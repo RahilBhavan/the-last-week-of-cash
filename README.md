@@ -1,5 +1,7 @@
 # The Last Week of Cash: replay four disclosures before a retailer ran out of options
 
+
+**Live:** https://rahilbhavan.github.io/the-last-week-of-cash/
 ![December base case showing Bed Bath & Beyond’s exchange extension and a modeled sale that can close as late as week 10 while preserving the cash floor.](docs/desktop.png)
 
 A browser case study replays four Bed Bath & Beyond disclosures from December 2022 to January 2023. It keeps dated SEC facts separate from an editable 13-week scenario and compares a debt exchange, an asset sale, and new equity against a no-action baseline.

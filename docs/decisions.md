@@ -19,3 +19,11 @@ This log covers substantive decisions made during the build. Each decision names
 | Use Proofline 1.0.0 with a signed research masthead, a dated rail and one cash figure | Follows the applicable portfolio identity. Dated controls sit beside the public facts, while the ledger gives an exact text path. The broken range is labeled when acceleration dominates. | Exact Chromium renders and keyboard checks in [verification](verification.md). |
 | Keep filings external and pin their hashes | Small repo and direct original sources. Reproducing retrieval requires SEC access. | Source manifest and direct source links. |
 | Deliver as a public standalone portfolio repository | A recruiter can clone and reproduce the demo directly. The source for each project has its own history and verification. | Local Git and GitHub head readback. |
+
+## GitHub delivery
+
+This is a public repository under RahilBhavan so the project can be reviewed and run as a standalone portfolio case. The implementation and review used separate AI agent passes.
+
+GitHub Pages serves the root of main because the browser demo and shared simulator use portable relative paths, and the same branch contains the method notes.
+
+The published HTML, CSS, browser entry point, model, and case data matched the reviewed source bytes over HTTPS. The method link returned HTTP 200 and JavaScript modules returned a JavaScript content type.
