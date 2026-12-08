@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The Last Week of Cash · Bed Bath &amp; Beyond case study</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header class="mast"><div class="wrap"><strong>Rahil Bhavan Research</strong><span>Restructuring case study</span></div></header>
+<main class="wrap">
+  <header class="intro">
+    <h1>The Last Week of Cash</h1>
+    <p>Replay four disclosures from Bed Bath &amp; Beyond. See how much time a sale, a debt exchange, or new equity could buy under the same 13-week cash assumptions.</p>
+  </header>
+  <noscript><p>Enable JavaScript to run the interactive cash model.</p></noscript>
+  <section aria-labelledby="dates-title">
+    <h2 id="dates-title" class="eyebrow">Public record</h2>
+    <div id="dates" class="dates" role="group" aria-label="Disclosure date"></div>
+    <div id="evidence" class="evidence" aria-live="polite"></div>
+  </section>
+  <section class="model" aria-labelledby="model-title">
+    <aside>
+      <h2 id="model-title">Cash assumptions</h2>
+      <p>Set the cash available on the selected date. The filing reports a separate, earlier balance.</p>
+      <form id="controls">
+        <label>Opening cash <span>USD millions</span><input id="opening" type="number" min="0" max="1500" step="0.1" value="160" required></label>
+        <label>Weekly cash burn <span>USD millions</span><input id="burn" type="number" min="0" max="150" step="0.1" value="12" required></label>
+        <label>Minimum cash <span>USD millions</span><input id="floor" type="number" min="0" max="1500" step="0.1" value="25" required></label>
+        <label>Closing delay <span>Extra weeks</span><input id="delay" type="number" min="0" max="12" step="1" value="0" required></label>
+        <label class="check" id="waiver-row" hidden><input id="waiver" type="checkbox"> Assume lender forbearance</label>
+        <button class="reset" type="reset">Reset assumptions</button>
+        <p id="input-error" role="status"></p>
+      </form>
+    </aside>
+    <div>
+      <section aria-labelledby="runway-title">
+        <h2 id="runway-title">13-week cash runway</h2>
+        <p id="summary" class="summary" aria-live="polite"></p>
+        <div class="figure">
+          <canvas id="chart" role="img" aria-label="Modeled weekly cash. Exact cash movements are in the cash ledger below."></canvas>
+          <p id="chart-note"></p>
+        </div>
+        <div id="options" class="options" role="group" aria-label="Inspect a financing option"></div>
+        <details id="ledger"><summary>Show the selected option’s weekly ledger</summary><div id="ledger-data" class="table-scroll"></div></details>
+      </section>
+      <section id="recoveries" class="recoveries" aria-labelledby="recovery-title" hidden>
+        <h2 id="recovery-title">Recovery illustration</h2>
+        <p>Drag the example pool across the priority thresholds. The pool is after costs, any separately reserved letter-of-credit cash and claims outside these tiers.</p>
+        <label for="pool">Distributable pool <output id="pool-value" for="pool"></output></label>
+        <input id="pool" type="range" min="0" max="2200" step="1" value="1000">
+        <div id="waterfall"></div>
+      </section>
+    </div>
+  </section>
+</main>
+<footer class="wrap">Independent historical exercise. Scenario values are illustrative. <a href="./docs/method.md">Read the model and source notes</a>.</footer>
+</body>
+</html>

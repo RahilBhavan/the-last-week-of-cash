@@ -1,0 +1,365 @@
+[
+  {
+    "date": "2022-12-20",
+    "cases": [
+      {
+        "burnUSDm": 12,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 10,
+            "shortfall": 12,
+            "lowUSDm": -21
+          },
+          {
+            "id": "exchange",
+            "close": 1,
+            "reason": null,
+            "floorBreach": 11,
+            "shortfall": 13,
+            "lowUSDm": -4,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 124,
+            "lastViableClose": 10
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 129,
+            "lastViableClose": 10
+          }
+        ]
+      },
+      {
+        "burnUSDm": 24,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 6,
+            "shortfall": 7,
+            "lowUSDm": -177
+          },
+          {
+            "id": "exchange",
+            "close": 1,
+            "reason": null,
+            "floorBreach": 6,
+            "shortfall": 7,
+            "lowUSDm": -160,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": 12,
+            "shortfall": 13,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": 11,
+            "shortfall": 12,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          }
+        ]
+      }
+    ],
+    "waterfall": null
+  },
+  {
+    "date": "2023-01-05",
+    "cases": [
+      {
+        "burnUSDm": 12,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 10,
+            "shortfall": 12,
+            "lowUSDm": -21
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 10,
+            "shortfall": 12,
+            "lowUSDm": -21,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 124,
+            "lastViableClose": 10
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 129,
+            "lastViableClose": 10
+          }
+        ]
+      },
+      {
+        "burnUSDm": 24,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 5,
+            "shortfall": 6,
+            "lowUSDm": -177
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 5,
+            "shortfall": 6,
+            "lowUSDm": -177,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": 12,
+            "shortfall": 13,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": 11,
+            "shortfall": 12,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          }
+        ]
+      }
+    ],
+    "waterfall": null
+  },
+  {
+    "date": "2023-01-10",
+    "cases": [
+      {
+        "burnUSDm": 12,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 10,
+            "shortfall": 12,
+            "lowUSDm": -21
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 10,
+            "shortfall": 12,
+            "lowUSDm": -21,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 124,
+            "lastViableClose": 10
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": null,
+            "shortfall": null,
+            "lowUSDm": 129,
+            "lastViableClose": 10
+          }
+        ]
+      },
+      {
+        "burnUSDm": 24,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 5,
+            "shortfall": 6,
+            "lowUSDm": -177
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 5,
+            "shortfall": 6,
+            "lowUSDm": -177,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": 4,
+            "reason": null,
+            "floorBreach": 12,
+            "shortfall": 13,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          },
+          {
+            "id": "equity",
+            "close": 2,
+            "reason": null,
+            "floorBreach": 11,
+            "shortfall": 12,
+            "lowUSDm": -27,
+            "lastViableClose": null
+          }
+        ]
+      }
+    ],
+    "waterfall": null
+  },
+  {
+    "date": "2023-01-26",
+    "cases": [
+      {
+        "burnUSDm": 12,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1132.2
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1132.2,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": null,
+            "reason": "Needs lender forbearance",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1132.2,
+            "lastViableClose": null
+          },
+          {
+            "id": "equity",
+            "close": null,
+            "reason": "Needs lender forbearance",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1132.2,
+            "lastViableClose": null
+          }
+        ]
+      },
+      {
+        "burnUSDm": 24,
+        "options": [
+          {
+            "id": "none",
+            "close": null,
+            "reason": null,
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1288.2
+          },
+          {
+            "id": "exchange",
+            "close": null,
+            "reason": "Exchange terminated",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1288.2,
+            "lastViableClose": null
+          },
+          {
+            "id": "sale",
+            "close": null,
+            "reason": "Needs lender forbearance",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1288.2,
+            "lastViableClose": null
+          },
+          {
+            "id": "equity",
+            "close": null,
+            "reason": "Needs lender forbearance",
+            "floorBreach": 1,
+            "shortfall": 1,
+            "lowUSDm": -1288.2,
+            "lastViableClose": null
+          }
+        ]
+      }
+    ],
+    "waterfall": {
+      "rows": [
+        {
+          "name": "ABL principal",
+          "claim": 5500,
+          "paid": 5500
+        },
+        {
+          "name": "FILO principal",
+          "claim": 3750,
+          "paid": 3750
+        },
+        {
+          "name": "Other unsecured claims (assumed)",
+          "claim": 10000,
+          "paid": 750
+        }
+      ],
+      "residual": 0
+    }
+  }
+]
